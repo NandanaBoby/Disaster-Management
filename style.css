@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d1c4ec; /* Updated background color */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background-color: #e0c5d9; /* Updated inner box color */
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 350px;  /* Makes it a vertical rectangle */
+    height: 600px; /* Increased height */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+h1 {
+    font-family: 'Limelight', cursive; /* Apply Limelight font */
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 26px; /* Adjust size if needed */
+}
+
+
+#status, #warning, #nearby {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+/* Weather Alert Styling */
+#warning {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#status {
+    font-size: 18px;
+}
+
+/* Color-coded warnings */
+.red {
+    background-color: red;
+    color: white;
+}
+
+.yellow {
+    background-color: yellow;
+    color: black;
+}
+
+.green {
+    background-color: green;
+    color: white;
+}
+
+/* Safe Zone button-style display */
+#nearby {
+    font-size: 16px;
+    
+    color: rgb(10, 10, 10);
+    padding: 12px 20px;
+    
+    display: inline-block;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#nearby:hover {
+    background-color: #efc6c6; /* Darker green on hover */
+}
